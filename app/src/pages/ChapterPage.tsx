@@ -42,7 +42,7 @@ export function ChapterPage() {
 
         {chapter.disclaimer ? (
           <Callout tone="warning" className="mb-8">
-            {chapter.disclaimer}
+            <MarkdownView markdown={chapter.disclaimer} />
           </Callout>
         ) : null}
 

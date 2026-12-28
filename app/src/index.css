@@ -80,3 +80,10 @@
     @apply bg-cream-200 font-semibold text-warm-900;
   }
 }
+
+/* Oculta el badge "Powered by Netlify" que Netlify inyecta en el edge (iframe con
+   id fijo). Es un workaround no oficial: si Netlify cambia el id o la inyección,
+   el badge puede reaparecer y habrá que resolverlo desde el panel de Netlify. */
+#nl-badge-frame {
+  display: none !important;
+}
