@@ -7,6 +7,10 @@
   command = "npm run build"
   publish = "dist"
 
+[build.environment]
+  # Vite 8 requiere Node 20.19+ / 22.12+; fijamos 22 para el build en Netlify.
+  NODE_VERSION = "22"
+
 # SPA: todas las rutas sirven index.html (React Router / BrowserRouter).
 [[redirects]]
   from = "/*"
