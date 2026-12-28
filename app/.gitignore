@@ -14,6 +14,9 @@ dev-dist
 coverage
 *.local
 
+# Contenido generado en build (regenerado por scripts/build-content.mjs en predev/prebuild)
+src/content
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
