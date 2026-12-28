@@ -1,0 +1,82 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-cream-100 font-sans text-warm-900 antialiased;
+  }
+}
+
+@layer components {
+  .markdown {
+    @apply text-base leading-relaxed text-warm-800;
+  }
+
+  .markdown h3 {
+    @apply mb-2 mt-6 font-display text-lg font-bold text-warm-900;
+  }
+
+  .markdown h4 {
+    @apply mb-1 mt-4 font-semibold text-warm-900;
+  }
+
+  .markdown p {
+    @apply my-3;
+  }
+
+  .markdown strong {
+    @apply font-bold text-warm-900;
+  }
+
+  .markdown ul {
+    @apply my-3 list-disc space-y-1 pl-6;
+  }
+
+  .markdown ol {
+    @apply my-3 list-decimal space-y-1 pl-6;
+  }
+
+  .markdown li > ul,
+  .markdown li > ol {
+    @apply my-1;
+  }
+
+  .markdown blockquote {
+    @apply my-4 rounded-2xl border border-terracotta/30 bg-terracotta/10 px-4 py-3;
+  }
+
+  .markdown blockquote p {
+    @apply my-1;
+  }
+
+  .markdown a {
+    @apply font-medium text-terracotta-dark underline decoration-terracotta/40 underline-offset-2;
+  }
+
+  .markdown code {
+    @apply rounded bg-cream-200 px-1 py-0.5 text-sm;
+  }
+
+  .markdown hr {
+    @apply my-6 border-cream-300;
+  }
+
+  /* Tablas: con desplazamiento horizontal en pantallas chicas. */
+  .markdown table {
+    @apply my-4 block w-full overflow-x-auto border-collapse;
+  }
+
+  .markdown th,
+  .markdown td {
+    @apply border border-cream-300 px-3 py-2 text-left text-sm align-top;
+  }
+
+  .markdown thead th {
+    @apply bg-cream-200 font-semibold text-warm-900;
+  }
+}

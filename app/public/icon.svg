@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Guía de Crianza">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FDF6EC" />
+      <stop offset="1" stop-color="#F3E7D6" />
+    </linearGradient>
+  </defs>
+  <circle cx="256" cy="256" r="248" fill="url(#bg)" />
+  <circle cx="256" cy="256" r="248" fill="none" stroke="#E9D8C2" stroke-width="8" />
+  <path
+    d="M256 388c-8 0-15-3-21-9l-96-92c-38-37-38-98 0-135 37-36 97-36 134 0l-17 17c-28-27-73-27-100 0-28 27-28 71 0 98l100 96 100-96c28-27 28-71 0-98l17-17c38 37 38 98 0 135l-96 92c-6 6-13 9-21 9z"
+    fill="#C4705A"
+  />
+  <circle cx="196" cy="182" r="12" fill="#8AA07E" />
+  <circle cx="317" cy="182" r="12" fill="#8AA07E" />
+  <circle cx="214" cy="214" r="10" fill="#3E332C" />
+  <circle cx="298" cy="214" r="10" fill="#3E332C" />
+  <path d="M226 250c12 14 48 14 60 0" fill="none" stroke="#3E332C" stroke-width="10" stroke-linecap="round" />
+</svg>

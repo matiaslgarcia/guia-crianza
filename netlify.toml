@@ -1,0 +1,14 @@
+# Configuración de despliegue para Netlify (repo con /guia-crianza + /app).
+# Netlify lee este archivo desde la raíz del repositorio.
+
+[build]
+  # La app vive en /app; las rutas de [build] son relativas a este base.
+  base = "app"
+  command = "npm run build"
+  publish = "dist"
+
+# SPA: todas las rutas sirven index.html (React Router / BrowserRouter).
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
